@@ -1,0 +1,19 @@
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Root Config</title>
+  </head>
+  <body>
+    <!-- Importmap con las rutas de los hijos -->
+    <script type="systemjs-importmap" src="/src/importmap.json"></script>
+
+    <!-- Librerías de SystemJS -->
+    <script src="https://cdn.jsdelivr.net/npm/systemjs@6.14.0/dist/system.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/systemjs@6.14.0/dist/extras/amd.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/systemjs@6.14.0/dist/extras/named-exports.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/systemjs@6.14.0/dist/extras/use-default.min.js"></script>
+
+    <!-- Carga el root-config -->
+    <script type="module" src="/src/root-config.ts"></script>
+  </body>
+</html>
