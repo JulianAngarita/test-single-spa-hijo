@@ -5,7 +5,7 @@
     "clean": "npx rimraf dist",
     "build:dev": "npm run clean && ng build --configuration development",
     "start": "npm run build:dev && npm run serve:mf",
-    "build": "ng build --configuration development",
+    "build": "ng build --configuration production",
     "serve:mf": "npm run build && npx http-server dist/test-single-spa-hijo -p 4000 --cors"
   },
   "private": true,

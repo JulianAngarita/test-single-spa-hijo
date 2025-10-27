@@ -27,7 +27,8 @@
             "inlineStyleLanguage": "scss",
             "assets": [
               "src/favicon.ico",
-              "src/assets"
+              "src/assets",
+              "src/_headers"
             ],
             "styles": [
               "src/styles.scss"
@@ -38,7 +39,7 @@
               "libraryName": "test-single-spa-hijo",
               "libraryTarget": "umd"
             },
-            "deployUrl": "http://localhost:4000/"
+            "deployUrl": "./"
           },
           "configurations": {
             "production": {
